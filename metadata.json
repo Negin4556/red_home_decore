@@ -1,0 +1,6 @@
+{
+  "name": "قرمز | فروشگاه اکسسوری منزل",
+  "description": "فروشگاه تخصصی اکسسوری و اشیای دکوراتیو منزل با هویت مینیمال و ترکیب رنگی قرمز، مشکی و سفید.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
